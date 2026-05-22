@@ -1,0 +1,28 @@
+{
+    "name": "Progressive Dice",
+    "author": "herenoob55",
+    "version": "1.0.0",
+    "description": "A die with 6 faces valued at 10k, 20k, 30k, 40k, 50k, and 60k",
+    "dice": [
+        {
+            "ide": "progressive_die",
+            "rarity": 2,
+            "prio": 5,
+            "sprite": "sprites/progressive_die.png",
+            "faces": [
+                {"value": 10000},
+                {"value": 20000},
+                {"value": 30000},
+                {"value": 40000},
+                {"value": 50000},
+                {"value": 60000}
+            ],
+            "faces_desc": "[spr_dice_icon,0] 10k/20k/30k/40k/50k/60k",
+            "tag": ["faces_even"],
+            "kw": ["progression"],
+            "title": "Progressive Die",
+            "description": "A die with 6 faces valued at 10k, 20k, 30k, 40k, 50k, and 60k. Uncommon rarity."
+        }
+    ],
+    "rings": []
+}
